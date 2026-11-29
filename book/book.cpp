@@ -72,7 +72,7 @@ double Book::boardDistance(const Board& b0, const Board& b1, Bitmap mask)
   Bitmap pieceMaps1[NUMPLAS][NUMTYPES];
   for(pla_t pla = SILV; pla <= GOLD; pla++)
   {
-    for(int i = 0; i <= NUMTYPES; i++)
+    for(int i = 0; i < NUMTYPES; i++)
     {
       pieceMaps0[pla][i] = b0.pieceMaps[pla][i] & mask;
       pieceMaps1[pla][i] = b1.pieceMaps[pla][i] & mask;
