@@ -5,6 +5,7 @@
  */
 
 #include <algorithm>
+#include <cmath>
 #include <set>
 #include "../core/global.h"
 #include "../board/board.h"

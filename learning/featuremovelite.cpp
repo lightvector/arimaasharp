@@ -4,8 +4,8 @@
  * Author: davidwu
  */
 
-#include <boost/static_assert.hpp>
 #include <algorithm>
+#include <cmath>
 #include "../core/global.h"
 #include "../board/board.h"
 #include "../board/boardmovegen.h"
