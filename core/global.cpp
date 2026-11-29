@@ -4,6 +4,7 @@
  * Author: davidwu
  */
 
+#include <cinttypes>
 #include <cstdio>
 #include <cstdarg>
 #include <fstream>
@@ -79,7 +80,7 @@ string Global::int64ToString(int64_t x)
 string Global::uint64ToHexString(uint64_t x)
 {
   char buf[32];
-  sprintf(buf,"%016llx",x); //Spurious g++ warning on this line?
+  sprintf(buf,"%016" PRIx64,x);
   return string(buf);
 }
 

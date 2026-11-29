@@ -3,6 +3,8 @@
  * Author: davidwu
  */
 
+#include <cinttypes>
+#include <cstdio>
 #include <set>
 #include "../core/global.h"
 #include "../core/rand.h"
@@ -129,9 +131,9 @@ static void testBestOnly(GameIterator& iter, bool printPrunedBest,
       }
     }
   }
-  printf("Prunes %lld/%lld (%.4f %%) of bestmoves\n",
+  printf("Prunes %" PRId64 "/%" PRId64 " (%.4f %%) of bestmoves\n",
       matched,total,(double)matched/total*100);
-  printf("Prunes in %lld/%lld (%.4f %%) of poses\n",
+  printf("Prunes in %" PRId64 "/%" PRId64 " (%.4f %%) of poses\n",
       matchedPos,total,(double)matchedPos/total*100);
   printf("PosGainFactor: %.1f\n",
       (double)matchedPos / matched);
@@ -222,13 +224,13 @@ static void testFull(GameIterator& iter, bool printPrunedBest,
     }
   }
 
-  printf("Prunes %lld/%lld (%.4f %%) of bestmoves\n",
+  printf("Prunes %" PRId64 "/%" PRId64 " (%.4f %%) of bestmoves\n",
       matchedBest,totalBest,(double)matchedBest/totalBest*100);
-  printf("Prunes in %lld/%lld (%.4f %%) of poses\n",
+  printf("Prunes in %" PRId64 "/%" PRId64 " (%.4f %%) of poses\n",
       matchedPoses,totalPoses,(double)matchedPoses/totalPoses*100);
   printf("PosGainFactor: %.1f\n",
       (double)matchedPoses / matchedBest);
-  printf("Prunes %lld/%lld (%.4f %%) of moves\n",
+  printf("Prunes %" PRId64 "/%" PRId64 " (%.4f %%) of moves\n",
       matchedMoves,totalMoves,(double)matchedMoves/totalMoves*100);
   printf("MoveGainFactor: %.2f\n",
       ((double)matchedMoves/totalMoves) / ((double)matchedBest/totalBest));
